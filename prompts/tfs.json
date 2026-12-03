@@ -1,0 +1,1307 @@
+{
+ "style": "Flat 2D vector illustration in a modern explainer-video style, clean shapes, soft gradients, bold simple forms, palette of teal, deep purple, warm yellow and coral, a single subject isolated on a pure plain white background, centered, whole subject fully visible with margin around it, no ground, no floor, no shadow, no scenery, no text, no letters, no numbers, no watermark",
+ "scenes": [
+  {
+   "id": "anchor",
+   "prompt": "A heavy iron ship anchor with a chain",
+   "w": 1024,
+   "h": 1024,
+   "seed": 100
+  },
+  {
+   "id": "angry_face",
+   "prompt": "A cartoon face with an angry expression, red cheeks",
+   "w": 1024,
+   "h": 1024,
+   "seed": 101
+  },
+  {
+   "id": "ball",
+   "prompt": "A single white baseball with red stitching",
+   "w": 1024,
+   "h": 1024,
+   "seed": 102
+  },
+  {
+   "id": "banana",
+   "prompt": "A ripe yellow banana",
+   "w": 1024,
+   "h": 1024,
+   "seed": 103
+  },
+  {
+   "id": "bank",
+   "prompt": "A classical bank building with columns",
+   "w": 1024,
+   "h": 640,
+   "seed": 104
+  },
+  {
+   "id": "banker",
+   "prompt": "A woman bank teller behind a bank counter, smiling",
+   "w": 1024,
+   "h": 1024,
+   "seed": 105
+  },
+  {
+   "id": "basketball",
+   "prompt": "A basketball player mid-jump-shot, hands and ball on cartoon fire, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 106
+  },
+  {
+   "id": "bat",
+   "prompt": "A single wooden baseball bat lying horizontally",
+   "w": 1024,
+   "h": 640,
+   "seed": 107
+  },
+  {
+   "id": "battery",
+   "prompt": "A cartoon battery almost empty with a red low level",
+   "w": 1024,
+   "h": 1024,
+   "seed": 108
+  },
+  {
+   "id": "big_jar",
+   "prompt": "A large glass jar full of hundreds of colorful marbles",
+   "w": 1024,
+   "h": 1024,
+   "seed": 109
+  },
+  {
+   "id": "book_tfs",
+   "prompt": "A thick closed hardcover book with a plain blue cover and a pencil on top",
+   "w": 1024,
+   "h": 1024,
+   "seed": 110
+  },
+  {
+   "id": "books",
+   "prompt": "A stack of five colorful books",
+   "w": 1024,
+   "h": 1024,
+   "seed": 111
+  },
+  {
+   "id": "brain",
+   "prompt": "A cute pink cartoon brain with a happy face",
+   "w": 1024,
+   "h": 1024,
+   "seed": 112
+  },
+  {
+   "id": "brain_bolt",
+   "prompt": "A cute pink cartoon brain with a bright yellow lightning bolt striking it, speed lines",
+   "w": 1024,
+   "h": 1024,
+   "seed": 113
+  },
+  {
+   "id": "brain_gear",
+   "prompt": "A pink cartoon brain with turning gears inside, thinking hard",
+   "w": 1024,
+   "h": 1024,
+   "seed": 114
+  },
+  {
+   "id": "burglar",
+   "prompt": "A cartoon burglar in a striped shirt and mask tiptoeing with a sack",
+   "w": 1024,
+   "h": 1024,
+   "seed": 115
+  },
+  {
+   "id": "calculator",
+   "prompt": "A chunky cartoon calculator",
+   "w": 1024,
+   "h": 1024,
+   "seed": 116
+  },
+  {
+   "id": "calendar",
+   "prompt": "A wall calendar with pages flying off",
+   "w": 1024,
+   "h": 1024,
+   "seed": 117
+  },
+  {
+   "id": "california",
+   "prompt": "A sunny beach with palm trees and the ocean",
+   "w": 1024,
+   "h": 640,
+   "seed": 118
+  },
+  {
+   "id": "camera",
+   "prompt": "A vintage camera",
+   "w": 1024,
+   "h": 1024,
+   "seed": 119
+  },
+  {
+   "id": "car_crash",
+   "prompt": "Two small cartoon cars bumped together with stars",
+   "w": 1024,
+   "h": 640,
+   "seed": 120
+  },
+  {
+   "id": "car_new",
+   "prompt": "A shiny new red sports car",
+   "w": 1024,
+   "h": 1024,
+   "seed": 121
+  },
+  {
+   "id": "cash",
+   "prompt": "A stack of green dollar bills",
+   "w": 1024,
+   "h": 1024,
+   "seed": 122
+  },
+  {
+   "id": "chain",
+   "prompt": "Three connected chain links glowing",
+   "w": 1024,
+   "h": 1024,
+   "seed": 123
+  },
+  {
+   "id": "checklist",
+   "prompt": "A clipboard with a checklist with green ticks",
+   "w": 1024,
+   "h": 1024,
+   "seed": 124
+  },
+  {
+   "id": "chess",
+   "prompt": "A chess player thinking hard over a chessboard, seated",
+   "w": 1024,
+   "h": 1024,
+   "seed": 125
+  },
+  {
+   "id": "clean_air",
+   "prompt": "Fresh green trees with blue sky and a small cloud",
+   "w": 1024,
+   "h": 1024,
+   "seed": 126
+  },
+  {
+   "id": "clock",
+   "prompt": "A round wall clock",
+   "w": 1024,
+   "h": 1024,
+   "seed": 127
+  },
+  {
+   "id": "coach",
+   "prompt": "A sports coach with a whistle and a clipboard, shouting encouragement, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 128
+  },
+  {
+   "id": "coin_flip",
+   "prompt": "A hand flipping a gold coin in the air",
+   "w": 1024,
+   "h": 1024,
+   "seed": 129
+  },
+  {
+   "id": "construction",
+   "prompt": "A half-built house with scaffolding and a crane",
+   "w": 1024,
+   "h": 640,
+   "seed": 130
+  },
+  {
+   "id": "couple_beach",
+   "prompt": "A happy couple relaxing on sun loungers on a beach under a palm tree",
+   "w": 1024,
+   "h": 640,
+   "seed": 131
+  },
+  {
+   "id": "crowd",
+   "prompt": "A small diverse crowd of six cartoon people standing together, curious faces",
+   "w": 1024,
+   "h": 640,
+   "seed": 132
+  },
+  {
+   "id": "crown",
+   "prompt": "A gold crown with jewels",
+   "w": 1024,
+   "h": 1024,
+   "seed": 133
+  },
+  {
+   "id": "crystal_ball",
+   "prompt": "A glowing crystal ball on a golden stand",
+   "w": 1024,
+   "h": 1024,
+   "seed": 134
+  },
+  {
+   "id": "dice",
+   "prompt": "Two white dice tumbling",
+   "w": 1024,
+   "h": 1024,
+   "seed": 135
+  },
+  {
+   "id": "doctor",
+   "prompt": "A friendly doctor in a white coat with a stethoscope holding a clipboard, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 136
+  },
+  {
+   "id": "dumbbell",
+   "prompt": "A very heavy black barbell with big weights",
+   "w": 1024,
+   "h": 1024,
+   "seed": 137
+  },
+  {
+   "id": "eye",
+   "prompt": "A big friendly cartoon eye looking sideways",
+   "w": 1024,
+   "h": 1024,
+   "seed": 138
+  },
+  {
+   "id": "eyes_pupil",
+   "prompt": "A close up of two cartoon eyes with very wide dilated pupils",
+   "w": 1024,
+   "h": 1024,
+   "seed": 139
+  },
+  {
+   "id": "fans",
+   "prompt": "A group of excited sports fans cheering and pointing, full body",
+   "w": 1024,
+   "h": 640,
+   "seed": 140
+  },
+  {
+   "id": "farm",
+   "prompt": "A small farmhouse with a red barn and green fields",
+   "w": 1024,
+   "h": 640,
+   "seed": 141
+  },
+  {
+   "id": "farmer",
+   "prompt": "A cheerful farmer with straw hat and overalls holding a pitchfork, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 142
+  },
+  {
+   "id": "feminist",
+   "prompt": "A group of women at a peaceful march holding blank banners",
+   "w": 1024,
+   "h": 640,
+   "seed": 143
+  },
+  {
+   "id": "finish_flag",
+   "prompt": "A checkered finish line flag",
+   "w": 1024,
+   "h": 1024,
+   "seed": 144
+  },
+  {
+   "id": "firefighter",
+   "prompt": "A firefighter in full yellow gear holding a hose, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 145
+  },
+  {
+   "id": "firetruck",
+   "prompt": "A red fire truck",
+   "w": 1024,
+   "h": 640,
+   "seed": 146
+  },
+  {
+   "id": "flow_wave",
+   "prompt": "A surfer riding a perfect smooth wave, absorbed and calm",
+   "w": 1024,
+   "h": 1024,
+   "seed": 147
+  },
+  {
+   "id": "forecaster",
+   "prompt": "A pundit in a suit pointing at a crystal ball, smug face, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 148
+  },
+  {
+   "id": "fork",
+   "prompt": "A road sign pointing in two directions at a fork in the road",
+   "w": 1024,
+   "h": 1024,
+   "seed": 149
+  },
+  {
+   "id": "formula",
+   "prompt": "A simple paper card with a short math formula and checkmarks, no readable words",
+   "w": 1024,
+   "h": 1024,
+   "seed": 150
+  },
+  {
+   "id": "founder",
+   "prompt": "A bold young startup founder in a black turtleneck, arms crossed, confident, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 151
+  },
+  {
+   "id": "friends",
+   "prompt": "Two old men friends laughing together, one with glasses, one with a beard, sitting on a bench",
+   "w": 1024,
+   "h": 640,
+   "seed": 152
+  },
+  {
+   "id": "friends_dinner",
+   "prompt": "Friends laughing together at a dinner table",
+   "w": 1024,
+   "h": 640,
+   "seed": 153
+  },
+  {
+   "id": "friendship",
+   "prompt": "Two hands clasped in friendship",
+   "w": 1024,
+   "h": 1024,
+   "seed": 154
+  },
+  {
+   "id": "gambler",
+   "prompt": "A nervous man about to throw dice at a casino table",
+   "w": 1024,
+   "h": 1024,
+   "seed": 155
+  },
+  {
+   "id": "ghost",
+   "prompt": "A cute white cartoon ghost",
+   "w": 1024,
+   "h": 1024,
+   "seed": 156
+  },
+  {
+   "id": "gift",
+   "prompt": "A wrapped gift box with a bow",
+   "w": 1024,
+   "h": 1024,
+   "seed": 157
+  },
+  {
+   "id": "globe",
+   "prompt": "A cartoon globe of the Earth",
+   "w": 1024,
+   "h": 1024,
+   "seed": 158
+  },
+  {
+   "id": "graduation",
+   "prompt": "A graduation cap and diploma",
+   "w": 1024,
+   "h": 1024,
+   "seed": 159
+  },
+  {
+   "id": "grave",
+   "prompt": "A cartoon gravestone with a tiny flower, no text",
+   "w": 1024,
+   "h": 1024,
+   "seed": 160
+  },
+  {
+   "id": "halo",
+   "prompt": "A glowing golden halo ring",
+   "w": 1024,
+   "h": 1024,
+   "seed": 161
+  },
+  {
+   "id": "handshake",
+   "prompt": "Two hands shaking firmly in a business deal",
+   "w": 1024,
+   "h": 1024,
+   "seed": 162
+  },
+  {
+   "id": "heart",
+   "prompt": "A red cartoon heart with a heartbeat line",
+   "w": 1024,
+   "h": 1024,
+   "seed": 163
+  },
+  {
+   "id": "heart_disease",
+   "prompt": "A red cartoon heart with a bandage and a hospital cross",
+   "w": 1024,
+   "h": 1024,
+   "seed": 164
+  },
+  {
+   "id": "hire",
+   "prompt": "Two people shaking hands across a desk, one in a suit",
+   "w": 1024,
+   "h": 640,
+   "seed": 165
+  },
+  {
+   "id": "hospital",
+   "prompt": "A small hospital building with a red cross",
+   "w": 1024,
+   "h": 1024,
+   "seed": 166
+  },
+  {
+   "id": "hot_flame",
+   "prompt": "A basketball wrapped in cartoon flames",
+   "w": 1024,
+   "h": 1024,
+   "seed": 167
+  },
+  {
+   "id": "hourglass",
+   "prompt": "An hourglass with sand running",
+   "w": 1024,
+   "h": 1024,
+   "seed": 168
+  },
+  {
+   "id": "house",
+   "prompt": "A cozy small house with a red door",
+   "w": 1024,
+   "h": 1024,
+   "seed": 169
+  },
+  {
+   "id": "house_big",
+   "prompt": "A big modern house with a pool",
+   "w": 1024,
+   "h": 1024,
+   "seed": 170
+  },
+  {
+   "id": "interviewer",
+   "prompt": "A job interviewer at a desk with a score sheet, pen in hand",
+   "w": 1024,
+   "h": 1024,
+   "seed": 171
+  },
+  {
+   "id": "investor",
+   "prompt": "A money manager in a suit looking at a stock chart on a laptop, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 172
+  },
+  {
+   "id": "landing_bad",
+   "prompt": "A small training airplane bouncing badly on a runway with dust",
+   "w": 1024,
+   "h": 640,
+   "seed": 173
+  },
+  {
+   "id": "landing_good",
+   "prompt": "A small training airplane landing smoothly on a runway",
+   "w": 1024,
+   "h": 640,
+   "seed": 174
+  },
+  {
+   "id": "lecture",
+   "prompt": "A lecture hall seen from the back with a teacher at a board",
+   "w": 1024,
+   "h": 640,
+   "seed": 175
+  },
+  {
+   "id": "lemon",
+   "prompt": "A bright yellow lemon slice",
+   "w": 1024,
+   "h": 1024,
+   "seed": 176
+  },
+  {
+   "id": "librarian",
+   "prompt": "A shy tidy librarian with glasses holding a stack of books, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 177
+  },
+  {
+   "id": "lightbulb",
+   "prompt": "A glowing yellow lightbulb",
+   "w": 1024,
+   "h": 1024,
+   "seed": 178
+  },
+  {
+   "id": "linda",
+   "prompt": "Linda, a bright outspoken woman in her thirties with short red hair and round glasses, holding a protest sign with no text, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 179
+  },
+  {
+   "id": "lock",
+   "prompt": "A heavy golden padlock",
+   "w": 1024,
+   "h": 1024,
+   "seed": 180
+  },
+  {
+   "id": "lottery",
+   "prompt": "A handful of lottery tickets fanned out with no numbers",
+   "w": 1024,
+   "h": 1024,
+   "seed": 181
+  },
+  {
+   "id": "lucky_clover",
+   "prompt": "A green four-leaf clover glowing",
+   "w": 1024,
+   "h": 1024,
+   "seed": 182
+  },
+  {
+   "id": "magnifier",
+   "prompt": "A big magnifying glass held over an open notebook with handwritten sums",
+   "w": 1024,
+   "h": 1024,
+   "seed": 183
+  },
+  {
+   "id": "manager",
+   "prompt": "A smiling office manager in a smart blue suit, waving, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 184
+  },
+  {
+   "id": "map",
+   "prompt": "A folded paper treasure map with a dotted path",
+   "w": 1024,
+   "h": 1024,
+   "seed": 185
+  },
+  {
+   "id": "medal",
+   "prompt": "A gold medal on a red ribbon",
+   "w": 1024,
+   "h": 1024,
+   "seed": 186
+  },
+  {
+   "id": "megaphone",
+   "prompt": "A red megaphone with sound waves",
+   "w": 1024,
+   "h": 1024,
+   "seed": 187
+  },
+  {
+   "id": "mia_happy",
+   "prompt": "Mia, a young woman with curly black hair in a bun, warm brown skin, mustard yellow sweater, dark trousers, standing, laughing happily, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 21
+  },
+  {
+   "id": "mia_smart",
+   "prompt": "Mia, a young woman with curly black hair in a bun, warm brown skin, mustard yellow sweater, dark trousers, standing, wearing glasses, holding a book, confident smile, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 21
+  },
+  {
+   "id": "midwest",
+   "prompt": "A wide farm field with a red barn and grey clouds",
+   "w": 1024,
+   "h": 640,
+   "seed": 190
+  },
+  {
+   "id": "money",
+   "prompt": "One green dollar bill with two gold coins on top of it",
+   "w": 1024,
+   "h": 1024,
+   "seed": 191
+  },
+  {
+   "id": "mood_cloud",
+   "prompt": "A small sad grey rain cloud",
+   "w": 1024,
+   "h": 1024,
+   "seed": 192
+  },
+  {
+   "id": "mood_sun",
+   "prompt": "A smiling cartoon sun with sunglasses",
+   "w": 1024,
+   "h": 1024,
+   "seed": 193
+  },
+  {
+   "id": "mug",
+   "prompt": "A plain white coffee mug with steam",
+   "w": 1024,
+   "h": 1024,
+   "seed": 194
+  },
+  {
+   "id": "network",
+   "prompt": "A glowing network of connected nodes and lines",
+   "w": 1024,
+   "h": 1024,
+   "seed": 195
+  },
+  {
+   "id": "newspaper",
+   "prompt": "A folded newspaper with a big headline area and no readable text",
+   "w": 1024,
+   "h": 640,
+   "seed": 196
+  },
+  {
+   "id": "nobel",
+   "prompt": "A gold award medal with a laurel wreath on a blue ribbon",
+   "w": 1024,
+   "h": 1024,
+   "seed": 197
+  },
+  {
+   "id": "noisy_room",
+   "prompt": "A noisy crowded cafe with sound waves and chatter bubbles",
+   "w": 1024,
+   "h": 640,
+   "seed": 198
+  },
+  {
+   "id": "notebook",
+   "prompt": "An open notebook with handwritten notes and a pencil",
+   "w": 1024,
+   "h": 1024,
+   "seed": 199
+  },
+  {
+   "id": "nurse",
+   "prompt": "A nurse in blue scrubs with a clipboard, kind face, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 200
+  },
+  {
+   "id": "open_book",
+   "prompt": "An open book with glowing pages",
+   "w": 1024,
+   "h": 1024,
+   "seed": 201
+  },
+  {
+   "id": "org_chart",
+   "prompt": "A team of people around a table reviewing a checklist together",
+   "w": 1024,
+   "h": 640,
+   "seed": 202
+  },
+  {
+   "id": "patient",
+   "prompt": "A patient sitting on a hospital bed in a gown, nervous face",
+   "w": 1024,
+   "h": 1024,
+   "seed": 203
+  },
+  {
+   "id": "peak",
+   "prompt": "A mountain with a flag on the highest peak",
+   "w": 1024,
+   "h": 1024,
+   "seed": 204
+  },
+  {
+   "id": "photo_album",
+   "prompt": "A photo album with polaroid pictures, no faces",
+   "w": 1024,
+   "h": 1024,
+   "seed": 205
+  },
+  {
+   "id": "piggy",
+   "prompt": "A pink piggy bank",
+   "w": 1024,
+   "h": 1024,
+   "seed": 206
+  },
+  {
+   "id": "pill",
+   "prompt": "A single capsule pill, half white half teal",
+   "w": 1024,
+   "h": 1024,
+   "seed": 207
+  },
+  {
+   "id": "pilot",
+   "prompt": "A flight instructor in a pilot uniform with aviator sunglasses, arms crossed, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 208
+  },
+  {
+   "id": "plane",
+   "prompt": "A white passenger airplane flying",
+   "w": 1024,
+   "h": 640,
+   "seed": 209
+  },
+  {
+   "id": "plane_crash",
+   "prompt": "A cartoon airplane with grey smoke trailing, falling",
+   "w": 1024,
+   "h": 1024,
+   "seed": 210
+  },
+  {
+   "id": "potion",
+   "prompt": "A small medicine bottle with pills",
+   "w": 1024,
+   "h": 1024,
+   "seed": 211
+  },
+  {
+   "id": "professor",
+   "prompt": "An older professor with glasses and a tweed jacket pointing at nothing, friendly, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 212
+  },
+  {
+   "id": "promotion",
+   "prompt": "An office worker climbing a staircase to a door with a star",
+   "w": 1024,
+   "h": 1024,
+   "seed": 213
+  },
+  {
+   "id": "puzzle",
+   "prompt": "Three jigsaw puzzle pieces fitting together",
+   "w": 1024,
+   "h": 1024,
+   "seed": 214
+  },
+  {
+   "id": "question",
+   "prompt": "A big purple question mark made of rounded shapes",
+   "w": 1024,
+   "h": 1024,
+   "seed": 215
+  },
+  {
+   "id": "queue",
+   "prompt": "A long queue of tired people waiting in the sun",
+   "w": 1024,
+   "h": 640,
+   "seed": 216
+  },
+  {
+   "id": "rabbit",
+   "prompt": "A cartoon rabbit sprinting at top speed with motion lines",
+   "w": 1024,
+   "h": 1024,
+   "seed": 217
+  },
+  {
+   "id": "rearview",
+   "prompt": "A car rear-view mirror showing a road behind",
+   "w": 1024,
+   "h": 1024,
+   "seed": 218
+  },
+  {
+   "id": "refund",
+   "prompt": "A paper receipt with a green arrow returning money",
+   "w": 1024,
+   "h": 1024,
+   "seed": 219
+  },
+  {
+   "id": "researchers",
+   "prompt": "Two friendly scientists in white lab coats talking excitedly, one tall and one short, full body",
+   "w": 1024,
+   "h": 640,
+   "seed": 220
+  },
+  {
+   "id": "robot_calc",
+   "prompt": "A cute boxy robot holding a calculator",
+   "w": 1024,
+   "h": 1024,
+   "seed": 221
+  },
+  {
+   "id": "salary",
+   "prompt": "An envelope full of cash for a salary payment",
+   "w": 1024,
+   "h": 1024,
+   "seed": 222
+  },
+  {
+   "id": "sam_cross",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, arms crossed, confident smirk, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_desk",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, sitting at a small desk, writing in a notebook with a pencil, concentrating",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_drive",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers driving a small teal car, relaxed, side view of the car",
+   "w": 1024,
+   "h": 640,
+   "seed": 7
+  },
+  {
+   "id": "sam_happy",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, jumping with joy, both arms raised, big smile, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_lift",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, straining to lift a very heavy barbell, sweating, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_old",
+   "prompt": "An elderly man with grey hair walking slowly with a wooden cane, cardigan, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_point",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, smiling very confidently, one finger raised in the air, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_read",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, reading an open book with great interest, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_run",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, running fast with motion lines, determined face, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_sad",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing with slumped shoulders, sad face looking down, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_scared",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, frightened, hands up near face, wide eyes, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_shock",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, embarrassed facepalm, one hand covering his face, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_shrug",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, shrugging with both palms up, unsure face, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_sit",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, sitting relaxed in a comfy armchair, calm face",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_think",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, hand on chin, looking up thoughtfully, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_tired",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, yawning, exhausted, droopy eyes, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_walk",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, walking casually to the side, relaxed, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_wave",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, waving hello with a big friendly smile, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_worried",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, biting his nails nervously, worried eyes, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "scale",
+   "prompt": "A big old-fashioned balance scale perfectly balanced",
+   "w": 1024,
+   "h": 1024,
+   "seed": 242
+  },
+  {
+   "id": "screech",
+   "prompt": "A scratched vinyl record with a jagged sound wave",
+   "w": 1024,
+   "h": 1024,
+   "seed": 243
+  },
+  {
+   "id": "seller",
+   "prompt": "A man holding up a coffee mug proudly, as if selling it, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 244
+  },
+  {
+   "id": "shark",
+   "prompt": "A cartoon shark fin in the ocean waves",
+   "w": 1024,
+   "h": 640,
+   "seed": 245
+  },
+  {
+   "id": "shield",
+   "prompt": "A blue shield with a check mark",
+   "w": 1024,
+   "h": 1024,
+   "seed": 246
+  },
+  {
+   "id": "shop",
+   "prompt": "A small shop front with an open sign with no text",
+   "w": 1024,
+   "h": 1024,
+   "seed": 247
+  },
+  {
+   "id": "shopper",
+   "prompt": "A shopper carrying several shopping bags, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 248
+  },
+  {
+   "id": "shopping_cart",
+   "prompt": "A shopping cart with a big box inside",
+   "w": 1024,
+   "h": 1024,
+   "seed": 249
+  },
+  {
+   "id": "sinking_ship",
+   "prompt": "A cartoon ship sinking into the sea",
+   "w": 1024,
+   "h": 1024,
+   "seed": 250
+  },
+  {
+   "id": "small_jar",
+   "prompt": "A tiny glass jar with only three marbles inside",
+   "w": 1024,
+   "h": 1024,
+   "seed": 251
+  },
+  {
+   "id": "snail",
+   "prompt": "A cute snail moving slowly",
+   "w": 1024,
+   "h": 1024,
+   "seed": 252
+  },
+  {
+   "id": "snowball",
+   "prompt": "A giant snowball rolling downhill, growing",
+   "w": 1024,
+   "h": 640,
+   "seed": 253
+  },
+  {
+   "id": "soldiers",
+   "prompt": "Three young soldiers in green uniforms standing in a row, full body",
+   "w": 1024,
+   "h": 640,
+   "seed": 254
+  },
+  {
+   "id": "souvenir",
+   "prompt": "A snow globe souvenir with a tiny Eiffel-like tower",
+   "w": 1024,
+   "h": 1024,
+   "seed": 255
+  },
+  {
+   "id": "speaker",
+   "prompt": "A confident speaker at a small podium with a microphone, mid speech",
+   "w": 1024,
+   "h": 1024,
+   "seed": 256
+  },
+  {
+   "id": "speech",
+   "prompt": "A white speech bubble with three dots",
+   "w": 1024,
+   "h": 1024,
+   "seed": 257
+  },
+  {
+   "id": "speech_two",
+   "prompt": "Two overlapping speech bubbles, one teal one coral",
+   "w": 1024,
+   "h": 1024,
+   "seed": 258
+  },
+  {
+   "id": "startup",
+   "prompt": "A modern startup office with laptops and a whiteboard with no text",
+   "w": 1024,
+   "h": 640,
+   "seed": 259
+  },
+  {
+   "id": "stats",
+   "prompt": "A sheet of paper with small bar charts and a pie chart",
+   "w": 1024,
+   "h": 1024,
+   "seed": 260
+  },
+  {
+   "id": "stock_chart",
+   "prompt": "A computer screen with a zig-zag stock chart",
+   "w": 1024,
+   "h": 640,
+   "seed": 261
+  },
+  {
+   "id": "stress",
+   "prompt": "A stressed office worker drowning in papers at a desk",
+   "w": 1024,
+   "h": 640,
+   "seed": 262
+  },
+  {
+   "id": "students",
+   "prompt": "Three university students in casual clothes standing together, confused, scratching their heads, full body",
+   "w": 1024,
+   "h": 640,
+   "seed": 263
+  },
+  {
+   "id": "subscribe",
+   "prompt": "A red play button with a bell icon",
+   "w": 1024,
+   "h": 1024,
+   "seed": 264
+  },
+  {
+   "id": "suitcase",
+   "prompt": "A travel suitcase covered with stickers",
+   "w": 1024,
+   "h": 1024,
+   "seed": 265
+  },
+  {
+   "id": "target",
+   "prompt": "A red and white archery target with an arrow in the center",
+   "w": 1024,
+   "h": 1024,
+   "seed": 266
+  },
+  {
+   "id": "tax_form",
+   "prompt": "A paper form with boxes and a pen",
+   "w": 1024,
+   "h": 1024,
+   "seed": 267
+  },
+  {
+   "id": "teacher",
+   "prompt": "A friendly teacher holding a red pen and a stack of essays, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 268
+  },
+  {
+   "id": "team",
+   "prompt": "A small sports team of four players in matching jerseys celebrating",
+   "w": 1024,
+   "h": 640,
+   "seed": 269
+  },
+  {
+   "id": "team_desk",
+   "prompt": "A small team of four people working around a table with papers",
+   "w": 1024,
+   "h": 640,
+   "seed": 270
+  },
+  {
+   "id": "test_paper",
+   "prompt": "A test paper with a big red A plus",
+   "w": 1024,
+   "h": 1024,
+   "seed": 271
+  },
+  {
+   "id": "textbook",
+   "prompt": "A thick school textbook with a ribbon bookmark",
+   "w": 1024,
+   "h": 1024,
+   "seed": 272
+  },
+  {
+   "id": "thermometer",
+   "prompt": "A thermometer showing very cold blue",
+   "w": 1024,
+   "h": 1024,
+   "seed": 273
+  },
+  {
+   "id": "trophy",
+   "prompt": "A shiny gold trophy cup",
+   "w": 1024,
+   "h": 1024,
+   "seed": 274
+  },
+  {
+   "id": "turtle",
+   "prompt": "A calm cartoon turtle with tiny glasses walking slowly",
+   "w": 1024,
+   "h": 1024,
+   "seed": 275
+  },
+  {
+   "id": "tv",
+   "prompt": "A retro television set showing a breaking news screen with no text",
+   "w": 1024,
+   "h": 640,
+   "seed": 276
+  },
+  {
+   "id": "two_heads",
+   "prompt": "Two cartoon heads in profile facing each other, one glowing yellow and fast with motion lines, one calm purple with glasses",
+   "w": 1024,
+   "h": 640,
+   "seed": 277
+  },
+  {
+   "id": "umbrella",
+   "prompt": "An open red umbrella in the rain",
+   "w": 1024,
+   "h": 1024,
+   "seed": 278
+  },
+  {
+   "id": "violin",
+   "prompt": "A violin with music notes floating",
+   "w": 1024,
+   "h": 1024,
+   "seed": 279
+  },
+  {
+   "id": "virus",
+   "prompt": "A cartoon green virus germ",
+   "w": 1024,
+   "h": 1024,
+   "seed": 280
+  },
+  {
+   "id": "volunteer",
+   "prompt": "A person with one hand in a bucket of ice water, grimacing",
+   "w": 1024,
+   "h": 1024,
+   "seed": 281
+  },
+  {
+   "id": "wallet",
+   "prompt": "A brown leather wallet with cash sticking out",
+   "w": 1024,
+   "h": 1024,
+   "seed": 282
+  },
+  {
+   "id": "warning",
+   "prompt": "A yellow triangle warning sign with an exclamation mark",
+   "w": 1024,
+   "h": 1024,
+   "seed": 283
+  },
+  {
+   "id": "wheel",
+   "prompt": "A colorful spinning prize wheel of fortune with segments and no numbers",
+   "w": 1024,
+   "h": 1024,
+   "seed": 284
+  },
+  {
+   "id": "yellow_fruit",
+   "prompt": "A bowl of yellow fruit, bananas and lemons",
+   "w": 1024,
+   "h": 1024,
+   "seed": 285
+  }
+ ]
+}
