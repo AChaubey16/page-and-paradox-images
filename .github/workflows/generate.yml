@@ -3,6 +3,8 @@ on:
   push:
     paths: ["prompts/**", "gen.py", ".github/workflows/generate.yml"]
   workflow_dispatch:
+  schedule:
+    - cron: '10 0 * * *'
 permissions:
   contents: write
 jobs:
