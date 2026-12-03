@@ -1,7 +1,7 @@
 name: generate-images
 on:
   push:
-    paths: ["prompts/**"]
+    paths: ["prompts/**", "gen.py", ".github/workflows/generate.yml"]
   workflow_dispatch:
 permissions:
   contents: write
