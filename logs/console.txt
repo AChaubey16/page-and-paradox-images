@@ -1,0 +1,12 @@
+model @cf/black-forest-labs/flux-2-klein-4b 1280 720 account id set: True token set: True
+ok images/test-tfs/t01.jpg
+ok images/test-tfs/t02.jpg
+ok images/test-tfs/t03.jpg
+ok images/test-tfs/t04.jpg
+ok images/test-tfs/t05.jpg
+ok images/test-tfs/t06.jpg
+ok images/test-tfs/t07.jpg
+ok images/test-tfs/t08.jpg
+ok images/test-tfs/t09.jpg
+ok images/test-tfs/t10.jpg
+failures: 0
