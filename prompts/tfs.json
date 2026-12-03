@@ -1,5 +1,5 @@
 {
- "style": "Flat 2D vector illustration in a modern explainer-video style, clean shapes, soft gradients, bold simple forms, palette of teal, deep purple, warm yellow and coral, a single subject isolated on a pure plain white background, centered, whole subject fully visible with margin around it, no ground, no floor, no shadow, no scenery, no text, no letters, no numbers, no watermark",
+ "style": "Flat 2D vector illustration in a modern explainer-video style, clean shapes, soft gradients, bold simple forms, palette of teal, deep purple, warm yellow and coral, a single subject isolated on a plain flat light grey background, centered, whole subject fully visible with margin around it, no ground, no floor, no shadow, no scenery, no text, no letters, no numbers, no watermark",
  "scenes": [
   {
    "id": "anchor",
@@ -248,7 +248,7 @@
   },
   {
    "id": "dice",
-   "prompt": "Two white dice tumbling",
+   "prompt": "Two red cartoon dice with white dots tumbling",
    "w": 640,
    "h": 640,
    "seed": 135
