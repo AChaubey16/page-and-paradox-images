@@ -27,8 +27,11 @@ def run(prompt, seed):
         parts = "".join(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n" for k, v in fields.items())
         return _decode(*_post((parts + f"--{b}--\r\n").encode(), f"multipart/form-data; boundary={b}"))
     return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8, "seed": seed}).encode(), "application/json"))
-print("model", MODEL, W, H)
 fails = 0
+os.makedirs("logs", exist_ok=True); LOG = open("logs/last-run.txt", "w")
+def log(*a):
+    m = " ".join(str(x) for x in a); print(m); LOG.write(m + "\n"); LOG.flush()
+log("model", MODEL, W, H, "account id set:", bool(ACC), "token set:", bool(TOK))
 for pf in sorted(glob.glob("prompts/*.json")):
     spec = json.load(open(pf)); book = os.path.splitext(os.path.basename(pf))[0]
     os.makedirs(f"images/{book}", exist_ok=True)
@@ -38,9 +41,9 @@ for pf in sorted(glob.glob("prompts/*.json")):
         prompt = sc["prompt"] + ". " + spec["style"]
         for attempt in range(3):
             try:
-                open(out, "wb").write(run(prompt, sc.get("seed", 1000 + i))); print("ok", out); break
+                open(out, "wb").write(run(prompt, sc.get("seed", 1000 + i))); log("ok", out); break
             except Exception as e:
-                print("retry", out, attempt, str(e)[:200]); time.sleep(5 * (attempt + 1))
+                log("retry", out, attempt, str(e)[:600]); time.sleep(5 * (attempt + 1))
         else:
             fails += 1
-print("failures:", fails)
+log("failures:", fails)
