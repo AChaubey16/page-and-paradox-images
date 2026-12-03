@@ -1,0 +1,46 @@
+"""Generate images with Cloudflare Workers AI for every prompt file in prompts/.
+Skips images that already exist, so re-runs only fill gaps."""
+import os, json, base64, glob, time, urllib.request, urllib.error
+ACC = os.environ["CF_ACCOUNT_ID"]; TOK = os.environ["CF_API_TOKEN"]
+MODEL = os.environ.get("CF_IMAGE_MODEL") or "@cf/black-forest-labs/flux-2-klein-4b"
+W, H = int(os.environ.get("IMG_W", 1280)), int(os.environ.get("IMG_H", 720))
+URL = f"https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/{MODEL}"
+def _post(body, ctype):
+    req = urllib.request.Request(URL, data=body, headers={"Authorization": f"Bearer {TOK}", "Content-Type": ctype})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return r.headers.get("Content-Type", ""), r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read()[:400]!r}")
+def _decode(ct, data):
+    if "json" in ct:
+        j = json.loads(data)
+        if not j.get("success", True): raise RuntimeError(j.get("errors"))
+        res = j.get("result") or {}
+        return base64.b64decode(res["image"] if isinstance(res, dict) else res)
+    return data
+def run(prompt, seed):
+    # FLUX.2 models on Workers AI take multipart form-data; older models take JSON.
+    if "flux-2" in MODEL:
+        b = "----pp" + str(int(time.time() * 1000))
+        fields = {"prompt": prompt, "width": str(W), "height": str(H), "seed": str(seed)}
+        parts = "".join(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n" for k, v in fields.items())
+        return _decode(*_post((parts + f"--{b}--\r\n").encode(), f"multipart/form-data; boundary={b}"))
+    return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8, "seed": seed}).encode(), "application/json"))
+print("model", MODEL, W, H)
+fails = 0
+for pf in sorted(glob.glob("prompts/*.json")):
+    spec = json.load(open(pf)); book = os.path.splitext(os.path.basename(pf))[0]
+    os.makedirs(f"images/{book}", exist_ok=True)
+    for i, sc in enumerate(spec["scenes"]):
+        out = f"images/{book}/{sc['id']}.jpg"
+        if os.path.exists(out): continue
+        prompt = sc["prompt"] + ". " + spec["style"]
+        for attempt in range(3):
+            try:
+                open(out, "wb").write(run(prompt, sc.get("seed", 1000 + i))); print("ok", out); break
+            except Exception as e:
+                print("retry", out, attempt, str(e)[:200]); time.sleep(5 * (attempt + 1))
+        else:
+            fails += 1
+print("failures:", fails)

@@ -1,0 +1,45 @@
+{
+ "style": "Flat 2D vector illustration, modern explainer-video style, clean shapes, soft gradients, subtle grain texture, bold simple characters with expressive faces, limited palette of teal, deep purple, warm yellow and coral, plain solid background, lots of empty space around the subject, wide horizontal composition, no text, no letters, no watermark",
+ "scenes": [
+  {
+   "id": "t01",
+   "prompt": "A human head in side profile, cut open to show two small characters inside the brain: one energetic character sprinting with motion lines, one calm character with glasses slowly reading a thick book, teal background"
+  },
+  {
+   "id": "t02",
+   "prompt": "A relaxed young man driving a small car on an empty winding road, a glowing lightning-bolt shape floating above his head, autopilot feeling, sunny yellow background"
+  },
+  {
+   "id": "t03",
+   "prompt": "A woman at a desk frowning in concentration, sweat drop on forehead, papers and a calculator in front of her, a heavy brain-shaped weight balanced on her head, deep purple background"
+  },
+  {
+   "id": "t04",
+   "prompt": "A wooden baseball bat and a white ball on a table with a few coins and a dollar bill next to them, a confused cartoon person scratching their head beside it, question marks floating, teal background"
+  },
+  {
+   "id": "t05",
+   "prompt": "A young student walking slowly down a long hallway, hunched like an old man, a faint ghostly outline of an elderly person with a cane walking in step behind him, soft coral background"
+  },
+  {
+   "id": "t06",
+   "prompt": "A nervous man in an airport seat gripping the armrests, a TV screen above him showing a plane with smoke, his shadow on the wall shaped like a giant scary airplane, deep purple background"
+  },
+  {
+   "id": "t07",
+   "prompt": "A large ship anchor attached by a chain to a giant price tag, a small shopper being pulled toward it, shopping bags in hand, warm yellow background"
+  },
+  {
+   "id": "t08",
+   "prompt": "A basketball player mid-jump-shot with his hands and the ball on cartoon fire, a crowd of excited fans in the background pointing, three balls in the hoop, teal background"
+  },
+  {
+   "id": "t09",
+   "prompt": "A big old-fashioned balance scale: on one side a single small sad broken coin weighing it down heavily, on the other side a pile of shiny happy coins rising up, coral background"
+  },
+  {
+   "id": "t10",
+   "prompt": "A person sitting at a lab table with one hand in a bucket of ice water, ice cubes and cold blue mist, grimacing face, a scientist in a white coat holding a stopwatch beside them, cool teal background"
+  }
+ ]
+}
