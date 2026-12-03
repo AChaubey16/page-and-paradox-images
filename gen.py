@@ -29,6 +29,7 @@ def run(prompt, seed):
         return _decode(*_post((parts + f"--{b}--\r\n").encode(), f"multipart/form-data; boundary={b}"))
     return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8, "seed": seed}).encode(), "application/json"))
 fails = 0
+STOP = False
 os.makedirs("logs", exist_ok=True); LOG = open("logs/last-run.txt", "w")
 def log(*a):
     m = " ".join(str(x) for x in a); print(m); LOG.write(m + "\n"); LOG.flush()
@@ -38,14 +39,19 @@ for pf in sorted(glob.glob("prompts/*.json")):
     os.makedirs(f"images/{book}", exist_ok=True)
     for i, sc in enumerate(spec["scenes"]):
         out = f"images/{book}/{sc['id']}.jpg"
-        if os.path.exists(out): continue
+        if STOP: break
+        if os.path.exists(out) and os.path.getsize(out) > 1000: continue
         prompt = sc["prompt"] + ". " + spec["style"]
         SIZE = (sc.get("w", spec.get("w", W)), sc.get("h", spec.get("h", H)))
         for attempt in range(3):
             try:
-                open(out, "wb").write(run(prompt, sc.get("seed", 1000 + i))); log("ok", out); break
+                data = run(prompt, sc.get("seed", 1000 + i))
+                if len(data) < 1000: raise RuntimeError("empty image")
+                open(out, "wb").write(data); log("ok", out); break
             except Exception as e:
-                log("retry", out, attempt, str(e)[:600]); time.sleep(5 * (attempt + 1))
+                log("retry", out, attempt, str(e)[:300])
+                if "daily free allocation" in str(e): log("STOP: daily Cloudflare limit reached"); fails += 1; STOP = True; break
+                time.sleep(5 * (attempt + 1))
         else:
             fails += 1
 log("failures:", fails)
