@@ -19,11 +19,12 @@ def _decode(ct, data):
         res = j.get("result") or {}
         return base64.b64decode(res["image"] if isinstance(res, dict) else res)
     return data
+SIZE = (W, H)
 def run(prompt, seed):
     # FLUX.2 models on Workers AI take multipart form-data; older models take JSON.
     if "flux-2" in MODEL:
         b = "----pp" + str(int(time.time() * 1000))
-        fields = {"prompt": prompt, "width": str(W), "height": str(H), "seed": str(seed)}
+        fields = {"prompt": prompt, "width": str(SIZE[0]), "height": str(SIZE[1]), "seed": str(seed)}
         parts = "".join(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n" for k, v in fields.items())
         return _decode(*_post((parts + f"--{b}--\r\n").encode(), f"multipart/form-data; boundary={b}"))
     return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8, "seed": seed}).encode(), "application/json"))
@@ -39,6 +40,7 @@ for pf in sorted(glob.glob("prompts/*.json")):
         out = f"images/{book}/{sc['id']}.jpg"
         if os.path.exists(out): continue
         prompt = sc["prompt"] + ". " + spec["style"]
+        SIZE = (sc.get("w", spec.get("w", W)), sc.get("h", spec.get("h", H)))
         for attempt in range(3):
             try:
                 open(out, "wb").write(run(prompt, sc.get("seed", 1000 + i))); log("ok", out); break

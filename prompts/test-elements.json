@@ -1,0 +1,75 @@
+{
+ "style": "Flat 2D vector illustration in a modern explainer-video style, clean shapes, soft gradients, bold simple forms, palette of teal, deep purple, warm yellow and coral, a single subject isolated on a pure plain white background, centered, whole subject fully visible with margin around it, no ground, no floor, no shadow, no scenery, no text, no letters, no numbers, no watermark",
+ "scenes": [
+  {
+   "id": "sam_think",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, hand on chin, looking up thoughtfully, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "bat",
+   "prompt": "A single wooden baseball bat lying horizontally",
+   "w": 1024,
+   "h": 576,
+   "seed": 11
+  },
+  {
+   "id": "ball",
+   "prompt": "A single white baseball with red stitching",
+   "w": 768,
+   "h": 768,
+   "seed": 12
+  },
+  {
+   "id": "money",
+   "prompt": "One green dollar bill with two gold coins on top of it",
+   "w": 1024,
+   "h": 768,
+   "seed": 13
+  },
+  {
+   "id": "sam_point",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, smiling very confidently, one finger raised in the air, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "sam_shock",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, embarrassed facepalm, one hand covering his face, full body",
+   "w": 768,
+   "h": 1024,
+   "seed": 7
+  },
+  {
+   "id": "brain_bolt",
+   "prompt": "A cute pink cartoon brain with a bright yellow lightning bolt striking it, speed lines",
+   "w": 1024,
+   "h": 1024,
+   "seed": 14
+  },
+  {
+   "id": "students",
+   "prompt": "Three university students in casual clothes standing together, confused, scratching their heads, full body",
+   "w": 1024,
+   "h": 768,
+   "seed": 15
+  },
+  {
+   "id": "university",
+   "prompt": "A grand classical university building with columns, steps and a dome, front view",
+   "w": 1024,
+   "h": 768,
+   "seed": 16
+  },
+  {
+   "id": "magnifier",
+   "prompt": "A big magnifying glass held over an open notebook with handwritten sums",
+   "w": 1024,
+   "h": 768,
+   "seed": 17
+  }
+ ]
+}
