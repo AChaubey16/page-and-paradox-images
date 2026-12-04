@@ -2,7 +2,7 @@
 Skips images that already exist, so re-runs only fill gaps."""
 import os, json, base64, glob, time, urllib.request, urllib.error
 ACC = os.environ["CF_ACCOUNT_ID"]; TOK = os.environ["CF_API_TOKEN"]
-MODEL = os.environ.get("CF_IMAGE_MODEL") or "@cf/black-forest-labs/flux-2-klein-4b"
+MODEL = os.environ.get("CF_IMAGE_MODEL") or "@cf/black-forest-labs/flux-1-schnell"
 W, H = int(os.environ.get("IMG_W", 1280)), int(os.environ.get("IMG_H", 720))
 URL = f"https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/{MODEL}"
 def _post(body, ctype):
@@ -27,6 +27,7 @@ def run(prompt, seed):
         fields = {"prompt": prompt, "width": str(SIZE[0]), "height": str(SIZE[1]), "seed": str(seed)}
         parts = "".join(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n" for k, v in fields.items())
         return _decode(*_post((parts + f"--{b}--\r\n").encode(), f"multipart/form-data; boundary={b}"))
+    # flux-1-schnell takes JSON and always returns a square 1024x1024 image (no width/height).
     return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8, "seed": seed}).encode(), "application/json"))
 fails = 0
 STOP = False
