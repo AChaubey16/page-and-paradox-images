@@ -28,7 +28,7 @@ def run(prompt, seed):
         parts = "".join(f"--{b}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n" for k, v in fields.items())
         return _decode(*_post((parts + f"--{b}--\r\n").encode(), f"multipart/form-data; boundary={b}"))
     # flux-1-schnell takes JSON and always returns a square 1024x1024 image (no width/height).
-    return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8, "seed": seed}).encode(), "application/json"))
+    return _decode(*_post(json.dumps({"prompt": prompt, "steps": 8}).encode(), "application/json"))
 fails = 0
 STOP = False
 os.makedirs("logs", exist_ok=True); LOG = open("logs/last-run.txt", "w")
