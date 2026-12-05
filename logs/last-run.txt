@@ -1,2 +1,0 @@
-model @cf/black-forest-labs/flux-1-schnell 1280 720 account id set: True token set: True
-failures: 0
