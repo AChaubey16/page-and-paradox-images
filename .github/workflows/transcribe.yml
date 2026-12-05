@@ -15,11 +15,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install faster-whisper
-      - run: python transcribe.py
+      - run: |
+          mkdir -p logs
+          python transcribe.py > logs/transcribe.txt 2>&1 || echo "exit $?" >> logs/transcribe.txt
+          tail -30 logs/transcribe.txt
       - name: Commit timings
         if: always()
         run: |
           git config user.name "image-bot"
           git config user.email "image-bot@users.noreply.github.com"
-          [ -d timings ] && git add timings || true
+          git add logs; [ -d timings ] && git add timings || true
           git diff --cached --quiet || (git commit -m "Add word timings" && git pull --rebase -q && git push)
