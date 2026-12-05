@@ -1,0 +1,233 @@
+{
+ "style": "Flat 2D vector illustration in a modern explainer-video style, clean shapes, soft gradients, bold simple forms, palette of teal, deep purple, warm yellow and coral, a single subject isolated on a plain flat light grey background, centered, whole subject fully visible with margin around it, no ground, no floor, no shadow, no scenery, no text, no letters, no numbers, no watermark",
+ "scenes": [
+  {
+   "id": "anvil",
+   "prompt": "A heavy black iron anvil"
+  },
+  {
+   "id": "athlete",
+   "prompt": "A tennis player holding a racket, full body"
+  },
+  {
+   "id": "birthday_cake",
+   "prompt": "A birthday cake with lit candles"
+  },
+  {
+   "id": "blow_dice",
+   "prompt": "A gambler blowing on dice cupped in his hands"
+  },
+  {
+   "id": "branches",
+   "prompt": "A road that splits into many branching paths, some ending in gold stars, some in dark storm clouds"
+  },
+  {
+   "id": "bridge",
+   "prompt": "A long red steel suspension bridge over water"
+  },
+  {
+   "id": "briefcase_cash",
+   "prompt": "An open briefcase full of green cash"
+  },
+  {
+   "id": "broke_man",
+   "prompt": "A broke man with his empty trouser pockets turned out, sad face, full body"
+  },
+  {
+   "id": "cemetery",
+   "prompt": "A quiet cemetery with many small plain gravestones and grass"
+  },
+  {
+   "id": "chart_down",
+   "prompt": "A big red arrow crashing downward on a chart"
+  },
+  {
+   "id": "chef",
+   "prompt": "A chef in a tall white hat holding a steaming plate, full body"
+  },
+  {
+   "id": "chicken",
+   "prompt": "A happy plump cartoon chicken pecking grain"
+  },
+  {
+   "id": "cliff",
+   "prompt": "A small car driving at the very edge of a steep cliff"
+  },
+  {
+   "id": "deck",
+   "prompt": "A spread fan of playing cards"
+  },
+  {
+   "id": "dentist",
+   "prompt": "A friendly dentist in a white coat holding a dental mirror, full body"
+  },
+  {
+   "id": "engineer",
+   "prompt": "An engineer in a yellow hard hat holding rolled blueprints, full body"
+  },
+  {
+   "id": "feather",
+   "prompt": "A light white feather floating"
+  },
+  {
+   "id": "flood",
+   "prompt": "A small house standing in brown flood water"
+  },
+  {
+   "id": "fund_manager",
+   "prompt": "A smug fund manager in a pinstripe suit holding a gold trophy, full body"
+  },
+  {
+   "id": "gold_bars",
+   "prompt": "A stack of shiny gold bars"
+  },
+  {
+   "id": "grateful",
+   "prompt": "Two open hands holding a small glowing red heart"
+  },
+  {
+   "id": "headlines",
+   "prompt": "Two newspapers side by side, one with a green up arrow and one with a red down arrow, no text"
+  },
+  {
+   "id": "journalist",
+   "prompt": "A journalist holding a notepad and a pen, interviewing, full body"
+  },
+  {
+   "id": "laptop_code",
+   "prompt": "A laptop showing lines of code and small charts"
+  },
+  {
+   "id": "lottery_win",
+   "prompt": "A woman jumping for joy holding a giant golden ticket"
+  },
+  {
+   "id": "lucky_chair",
+   "prompt": "A comfy office chair glowing with golden light"
+  },
+  {
+   "id": "lucky_fool",
+   "prompt": "A grinning man in a suit riding on top of a giant rolling gold coin"
+  },
+  {
+   "id": "mirror_ego",
+   "prompt": "A man in a suit admiring himself proudly in a tall mirror"
+  },
+  {
+   "id": "money_rain",
+   "prompt": "Lots of green dollar bills falling from the sky"
+  },
+  {
+   "id": "news_anchor",
+   "prompt": "A TV news anchor sitting at a news desk talking"
+  },
+  {
+   "id": "open_door",
+   "prompt": "An open door with bright light shining through"
+  },
+  {
+   "id": "party",
+   "prompt": "A group of friends at a birthday party with balloons and party hats"
+  },
+  {
+   "id": "philosopher",
+   "prompt": "A thoughtful old philosopher with grey hair and a tweed jacket holding a pipe, full body"
+  },
+  {
+   "id": "pianist",
+   "prompt": "A pianist playing a black grand piano"
+  },
+  {
+   "id": "pocket_watch",
+   "prompt": "An old golden pocket watch"
+  },
+  {
+   "id": "revolver",
+   "prompt": "An old six-chamber revolver cylinder seen from the front, simple flat icon"
+  },
+  {
+   "id": "rich_book",
+   "prompt": "A glossy hardcover book with a big gold dollar sign on the cover"
+  },
+  {
+   "id": "ripples",
+   "prompt": "Circular water ripples on a blue pond surface"
+  },
+  {
+   "id": "river",
+   "prompt": "A calm blue river winding through green land, seen from above"
+  },
+  {
+   "id": "roller",
+   "prompt": "A roller coaster track with big ups and downs and a small cart"
+  },
+  {
+   "id": "sam_calm",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, sitting cross-legged meditating peacefully with eyes closed"
+  },
+  {
+   "id": "sam_coin",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, holding up a big gold coin and looking at it, full body"
+  },
+  {
+   "id": "sam_phone_worried",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, staring at his smartphone with a worried face, full body"
+  },
+  {
+   "id": "sam_proud",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing proudly with hands on hips, chin up, full body"
+  },
+  {
+   "id": "sam_write",
+   "prompt": "Sam, a friendly young man with messy brown hair, round face, big expressive eyes, teal hoodie, dark jeans, white sneakers, standing, writing on a clipboard with a pen, full body"
+  },
+  {
+   "id": "smoke_bomb",
+   "prompt": "A cartoon bomb with a lit fuse"
+  },
+  {
+   "id": "socks",
+   "prompt": "A pair of colorful striped lucky socks"
+  },
+  {
+   "id": "sprout",
+   "prompt": "A small green plant sprouting from a mound of soil"
+  },
+  {
+   "id": "stoic",
+   "prompt": "An ancient Roman philosopher in a white toga holding a scroll, calm face, full body"
+  },
+  {
+   "id": "storm",
+   "prompt": "A dark storm cloud with lightning bolts and rain"
+  },
+  {
+   "id": "sunrise",
+   "prompt": "A warm sun rising over green hills"
+  },
+  {
+   "id": "swan_black",
+   "prompt": "A graceful black swan with a red beak swimming"
+  },
+  {
+   "id": "swan_white",
+   "prompt": "A graceful white swan swimming"
+  },
+  {
+   "id": "ten_thousand",
+   "prompt": "A huge crowd of hundreds of tiny people seen from above"
+  },
+  {
+   "id": "test_strip",
+   "prompt": "A medical test strip showing a red plus sign"
+  },
+  {
+   "id": "thin_ice",
+   "prompt": "A person walking carefully on cracking thin ice over dark water"
+  },
+  {
+   "id": "trader",
+   "prompt": "A stressed stock trader with a headset in front of several glowing screens"
+  }
+ ]
+}
